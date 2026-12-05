@@ -177,6 +177,24 @@ npm run dev
 - `.env` 가 없으면 **가짜 API(mock)** 로 실행돼요. 비밀번호는 `dev` 이고, 화면과 음성만 확인할 수 있어요.
 - `.env.example` 을 복사해 `.env` 를 만들고 값을 채우면 실제 Gemini와 Supabase를 써요. `.env` 는 `.gitignore` 에 들어 있어서 GitHub에 올라가지 않아요.
 
+## 문장 한꺼번에 넣기
+
+`.env` 에 키를 채운 뒤 내 컴퓨터에서 실행해요.
+
+- **이미 만든 데이터 넣기 (Gemini 안 씀)**: [`scripts/meeting-phrases.json`](scripts/meeting-phrases.json) 처럼 영어, 예문, 표현까지 적은 JSON을 Supabase에 바로 넣어요. 회의 필수 표현 25개가 들어 있어요.
+
+  ```bash
+  npm run import
+  ```
+
+- **한국어만 적어서 넣기 (Gemini가 만듦)**: [`scripts/seed-meeting.txt`](scripts/seed-meeting.txt) 처럼 한 줄에 한 문장씩 적으면 앱과 똑같이 Gemini로 만들어 저장해요. 무료 사용량 때문에 문장마다 7초씩 쉬어요.
+
+  ```bash
+  npm run seed
+  ```
+
+두 방법 모두 이미 저장된 한국어 문장은 건너뛰어서 여러 번 실행해도 중복되지 않아요. 다른 파일을 쓰려면 `npm run import -- 파일경로` 처럼 뒤에 붙이면 돼요.
+
 ## 폴더 구조
 
 ```

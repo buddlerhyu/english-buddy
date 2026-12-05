@@ -1,0 +1,354 @@
+[
+  {
+    "korean": "제 생각은요, 이 방법이 더 나을 것 같아요.",
+    "english": "The way I see it, this approach would work better.",
+    "note": "'In my opinion'보다 'The way I see it'이나 'I think'가 회의에서 더 부드럽게 들려요.",
+    "examples": [
+      ["The way I see it, we need more time.", "제가 보기엔 시간이 더 필요해요."],
+      ["Option B would work better for us.", "B안이 저희한테 더 잘 맞을 것 같아요."]
+    ],
+    "expressions": [
+      ["the way I see it", "제가 보기엔", "idiom"],
+      ["approach", "방법, 접근 방식", "word"],
+      ["work better", "더 효과가 있다, 더 잘 맞다", "idiom"]
+    ]
+  },
+  {
+    "korean": "저도 같은 생각이에요.",
+    "english": "I feel the same way.",
+    "note": "'Me too'보다 회의에서는 'I agree'나 'I feel the same way'가 자연스러워요.",
+    "examples": [
+      ["I agree with Sarah on this.", "이 건은 Sarah 의견에 동의해요."],
+      ["Good, we're on the same page.", "좋아요, 저희 생각이 같네요."]
+    ],
+    "expressions": [
+      ["feel the same way", "같은 생각이다", "idiom"],
+      ["agree with", "~에 동의하다", "idiom"],
+      ["on the same page", "같은 생각인, 이해가 일치하는", "idiom"]
+    ]
+  },
+  {
+    "korean": "조금 다른 의견이 있는데요, 말씀드려도 될까요?",
+    "english": "I see it a little differently. Can I share my thoughts?",
+    "note": "",
+    "examples": [
+      ["I have a slightly different take on this.", "이건 저는 조금 다르게 봐요."],
+      ["Can I add something here?", "여기에 하나 덧붙여도 될까요?"]
+    ],
+    "expressions": [
+      ["see it differently", "다르게 보다", "idiom"],
+      ["share one's thoughts", "생각을 말하다", "idiom"],
+      ["take", "견해, 관점", "word"]
+    ]
+  },
+  {
+    "korean": "좋은 지적이에요.",
+    "english": "That's a good point.",
+    "note": "",
+    "examples": [
+      ["You raised a good point earlier.", "아까 좋은 지적 하셨어요."],
+      ["Good point. Let's look into it.", "좋은 지적이에요. 한번 알아봐요."]
+    ],
+    "expressions": [
+      ["good point", "좋은 지적", "idiom"],
+      ["raise a point", "문제를 제기하다", "idiom"],
+      ["look into", "조사하다, 알아보다", "idiom"]
+    ]
+  },
+  {
+    "korean": "그 부분은 조금 우려가 돼요.",
+    "english": "I'm a little concerned about that part.",
+    "note": "'worried'보다 'concerned'가 업무 상황에서 더 차분하게 들려요.",
+    "examples": [
+      ["My main concern is the budget.", "제가 가장 걱정하는 건 예산이에요."],
+      ["I'm concerned about the timeline.", "일정이 좀 걱정돼요."]
+    ],
+    "expressions": [
+      ["be concerned about", "~이 우려되다", "idiom"],
+      ["concern", "걱정, 우려", "word"],
+      ["timeline", "일정", "word"]
+    ]
+  },
+  {
+    "korean": "그래서 언제까지라고요?",
+    "english": "Sorry, what was the deadline again?",
+    "note": "끝에 'again'을 붙이면 '아까 말한 거 다시'라는 뜻이 돼서 자연스럽게 되물을 수 있어요.",
+    "examples": [
+      ["When do you need this by?", "이거 언제까지 필요하세요?"],
+      ["What's the due date for the report?", "보고서 마감일이 언제예요?"]
+    ],
+    "expressions": [
+      ["deadline", "마감일, 기한", "word"],
+      ["what was ~ again?", "(되물을 때) ~이 뭐였죠?", "idiom"],
+      ["need sth by", "~까지 필요하다", "idiom"],
+      ["due date", "마감일", "word"]
+    ]
+  },
+  {
+    "korean": "제대로 이해하지 못했어요. 다시 한번 말씀해 주시겠어요?",
+    "english": "Sorry, I didn't quite catch that. Could you say that again?",
+    "note": "'I don't understand'는 내용이 어렵다는 뜻이 되기 쉬워요. 못 알아들었을 때는 'I didn't catch that'이 자연스러워요.",
+    "examples": [
+      ["Could you repeat the last part?", "마지막 부분 다시 말씀해 주시겠어요?"],
+      ["Sorry, I didn't catch your name.", "죄송해요, 성함을 못 들었어요."]
+    ],
+    "expressions": [
+      ["catch", "(말을) 알아듣다", "word"],
+      ["not quite", "완전히 ~하지는 못한", "idiom"],
+      ["repeat", "다시 말하다, 반복하다", "word"]
+    ]
+  },
+  {
+    "korean": "제가 이해한 게 맞는지 확인하고 싶어요.",
+    "english": "I just want to make sure I understood correctly.",
+    "note": "",
+    "examples": [
+      ["Let me make sure I've got this right.", "제가 제대로 이해했는지 확인할게요."],
+      ["So you mean we should wait until March?", "그러니까 3월까지 기다려야 한다는 말씀이죠?"]
+    ],
+    "expressions": [
+      ["make sure", "확실히 하다, 확인하다", "idiom"],
+      ["get sth right", "~을 제대로 이해하다", "idiom"],
+      ["correctly", "정확하게", "word"]
+    ]
+  },
+  {
+    "korean": "조금만 천천히 말씀해 주실 수 있을까요?",
+    "english": "Could you speak a little more slowly, please?",
+    "note": "",
+    "examples": [
+      ["Could you slow down a bit?", "조금만 천천히 해 주시겠어요?"],
+      ["Could you go over that one more time?", "그거 한 번 더 설명해 주시겠어요?"]
+    ],
+    "expressions": [
+      ["slow down", "속도를 늦추다", "idiom"],
+      ["a bit", "조금", "idiom"],
+      ["go over", "다시 설명하다, 검토하다", "idiom"]
+    ]
+  },
+  {
+    "korean": "예를 들어주실 수 있을까요?",
+    "english": "Could you give me an example?",
+    "note": "",
+    "examples": [
+      ["Can you give us a specific case?", "구체적인 사례를 들어주시겠어요?"],
+      ["For example, we could start with Korea.", "예를 들어, 한국부터 시작할 수 있어요."]
+    ],
+    "expressions": [
+      ["give an example", "예를 들다", "idiom"],
+      ["specific", "구체적인", "word"],
+      ["for example", "예를 들어", "idiom"]
+    ]
+  },
+  {
+    "korean": "방금 말씀하신 게 무슨 뜻인지 조금 더 설명해 주시겠어요?",
+    "english": "Could you elaborate a bit on what you just said?",
+    "note": "'explain more'도 되지만 'elaborate on'이 회의에서 자주 쓰여요.",
+    "examples": [
+      ["Can you elaborate on the new process?", "새 프로세스를 좀 더 자세히 설명해 주시겠어요?"],
+      ["What do you mean by 'phase two'?", "'2단계'라는 게 무슨 뜻이에요?"]
+    ],
+    "expressions": [
+      ["elaborate on", "~을 자세히 설명하다", "idiom"],
+      ["what do you mean by", "~가 무슨 뜻이에요?", "idiom"],
+      ["process", "절차, 프로세스", "word"]
+    ]
+  },
+  {
+    "korean": "검토해보고 전달하겠습니다.",
+    "english": "Let me review it and get back to you.",
+    "note": "",
+    "examples": [
+      ["I'll get back to you by tomorrow.", "내일까지 다시 연락드릴게요."],
+      ["We'll review the proposal this week.", "이번 주에 제안서를 검토할게요."]
+    ],
+    "expressions": [
+      ["review", "검토하다", "word"],
+      ["get back to", "~에게 다시 연락하다", "idiom"],
+      ["proposal", "제안서", "word"]
+    ]
+  },
+  {
+    "korean": "지금 바로 답하기는 어려워서, 확인해 보고 말씀드릴게요.",
+    "english": "I don't have an answer right now, but I'll check and let you know.",
+    "note": "",
+    "examples": [
+      ["Let me check and let you know.", "확인해 보고 알려드릴게요."],
+      ["I'm not sure off the top of my head.", "지금 바로는 잘 모르겠어요."]
+    ],
+    "expressions": [
+      ["right now", "지금 당장", "idiom"],
+      ["let sb know", "~에게 알려주다", "idiom"],
+      ["off the top of one's head", "당장 떠오르는 대로는", "idiom"]
+    ]
+  },
+  {
+    "korean": "그건 제 담당이 아니라서 담당자에게 확인해 볼게요.",
+    "english": "That's not really my area, but I'll check with the person in charge.",
+    "note": "",
+    "examples": [
+      ["Who's in charge of the budget?", "예산은 누가 담당해요?"],
+      ["I'll check with the legal team.", "법무팀에 확인해 볼게요."]
+    ],
+    "expressions": [
+      ["not my area", "제 담당 분야가 아닌", "idiom"],
+      ["check with", "~에게 확인하다", "idiom"],
+      ["in charge of", "~을 담당하는", "idiom"]
+    ]
+  },
+  {
+    "korean": "이번 주 금요일까지 공유드릴게요.",
+    "english": "I'll share it with you by this Friday.",
+    "note": "'until'은 계속되는 상태, 'by'는 마감 기한이에요. 기한을 말할 때는 'by'를 써요.",
+    "examples": [
+      ["I'll send it over by end of day.", "오늘 퇴근 전까지 보내드릴게요."],
+      ["Can you share the slides after the meeting?", "회의 끝나고 슬라이드 공유해 주실래요?"]
+    ],
+    "expressions": [
+      ["share sth with", "~와 공유하다", "idiom"],
+      ["by", "~까지 (기한)", "word"],
+      ["send over", "보내주다", "idiom"],
+      ["end of day", "오늘 업무 끝날 때까지 (EOD)", "idiom"]
+    ]
+  },
+  {
+    "korean": "이건 누가 담당하나요?",
+    "english": "Who's handling this?",
+    "note": "",
+    "examples": [
+      ["Who's responsible for the launch?", "출시는 누가 책임지고 있어요?"],
+      ["I can take care of it.", "제가 맡을게요."]
+    ],
+    "expressions": [
+      ["handle", "처리하다, 담당하다", "word"],
+      ["be responsible for", "~을 책임지다", "idiom"],
+      ["take care of", "~을 처리하다, 맡다", "idiom"]
+    ]
+  },
+  {
+    "korean": "일정이 조금 빠듯할 것 같아요.",
+    "english": "The schedule seems a bit tight.",
+    "note": "",
+    "examples": [
+      ["We're on a tight deadline.", "마감이 빠듯해요."],
+      ["Can we extend the deadline by a week?", "마감을 일주일 늘릴 수 있을까요?"]
+    ],
+    "expressions": [
+      ["tight", "빠듯한", "word"],
+      ["on a tight deadline", "마감이 빠듯한", "idiom"],
+      ["extend", "연장하다", "word"]
+    ]
+  },
+  {
+    "korean": "다음 단계는 뭔가요?",
+    "english": "What are the next steps?",
+    "note": "회의 끝에 할 일을 정리할 때 'next steps'를 복수형으로 자주 써요.",
+    "examples": [
+      ["Let's go over the action items.", "할 일 목록을 같이 짚어봐요."],
+      ["The next step is to get approval.", "다음 단계는 승인을 받는 거예요."]
+    ],
+    "expressions": [
+      ["next steps", "다음 단계, 후속 조치", "idiom"],
+      ["action item", "실행 과제, 할 일", "idiom"],
+      ["approval", "승인", "word"]
+    ]
+  },
+  {
+    "korean": "잠깐 끼어들어도 될까요?",
+    "english": "Sorry to interrupt, but can I jump in for a second?",
+    "note": "",
+    "examples": [
+      ["Can I just add one thing?", "하나만 덧붙여도 될까요?"],
+      ["Feel free to jump in anytime.", "언제든 편하게 끼어드세요."]
+    ],
+    "expressions": [
+      ["interrupt", "(말을) 끊다, 끼어들다", "word"],
+      ["jump in", "(대화에) 끼어들다", "idiom"],
+      ["for a second", "잠깐", "idiom"],
+      ["feel free to", "편하게 ~하세요", "idiom"]
+    ]
+  },
+  {
+    "korean": "제가 화면 공유할게요.",
+    "english": "Let me share my screen.",
+    "note": "",
+    "examples": [
+      ["Can everyone see my screen?", "다들 제 화면 보이세요?"],
+      ["Could you stop sharing for a moment?", "잠깐 화면 공유 멈춰 주시겠어요?"]
+    ],
+    "expressions": [
+      ["share one's screen", "화면을 공유하다", "idiom"],
+      ["let me", "제가 ~할게요", "idiom"],
+      ["for a moment", "잠깐", "idiom"]
+    ]
+  },
+  {
+    "korean": "이건 따로 얘기하는 게 좋을 것 같아요.",
+    "english": "Maybe we should take this offline.",
+    "note": "'take it offline'은 인터넷을 끊는다는 뜻이 아니라 '회의 밖에서 따로 이야기하자'는 회사 표현이에요.",
+    "examples": [
+      ["Let's discuss this separately.", "이건 따로 논의해요."],
+      ["Can we set up a separate call?", "따로 통화 일정 잡을 수 있을까요?"]
+    ],
+    "expressions": [
+      ["take sth offline", "(회의 밖에서) 따로 이야기하다", "idiom"],
+      ["separately", "따로", "word"],
+      ["set up", "(일정을) 잡다", "idiom"]
+    ]
+  },
+  {
+    "korean": "오늘 논의한 내용 정리해 볼게요.",
+    "english": "Let me quickly recap what we discussed today.",
+    "note": "",
+    "examples": [
+      ["To sum up, we'll launch in May.", "정리하면, 5월에 출시해요."],
+      ["I'll send a recap after the meeting.", "회의 끝나고 요약본 보내드릴게요."]
+    ],
+    "expressions": [
+      ["recap", "요약하다, 요약", "word"],
+      ["to sum up", "요약하면", "idiom"],
+      ["discuss", "논의하다", "word"]
+    ]
+  },
+  {
+    "korean": "시간이 다 돼서 여기서 마무리할게요.",
+    "english": "We're almost out of time, so let's wrap up here.",
+    "note": "",
+    "examples": [
+      ["Let's wrap up the meeting.", "회의 마무리할게요."],
+      ["We ran out of time, so let's continue tomorrow.", "시간이 다 돼서 내일 이어서 해요."]
+    ],
+    "expressions": [
+      ["wrap up", "마무리하다", "idiom"],
+      ["be out of time", "시간이 다 되다", "idiom"],
+      ["run out of time", "시간이 다 떨어지다", "idiom"]
+    ]
+  },
+  {
+    "korean": "제 말 잘 들리세요?",
+    "english": "Can you hear me okay?",
+    "note": "",
+    "examples": [
+      ["Can you hear me now?", "이제 들리세요?"],
+      ["I think you're on mute.", "음소거 상태이신 것 같아요."]
+    ],
+    "expressions": [
+      ["hear", "듣다, 들리다", "word"],
+      ["on mute", "음소거 상태인", "idiom"]
+    ]
+  },
+  {
+    "korean": "소리가 조금 끊겨요.",
+    "english": "You're breaking up a little.",
+    "note": "'Your sound is cut'은 어색해요. 통화나 화상회의에서 소리가 끊길 때는 'You're breaking up'이라고 해요.",
+    "examples": [
+      ["Sorry, you're breaking up.", "죄송한데 소리가 끊겨요."],
+      ["My connection is a bit unstable.", "제 인터넷 연결이 조금 불안정해요."]
+    ],
+    "expressions": [
+      ["break up", "(통화 소리가) 끊기다", "idiom"],
+      ["connection", "(인터넷) 연결", "word"],
+      ["unstable", "불안정한", "word"]
+    ]
+  }
+]

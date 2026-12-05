@@ -2,6 +2,9 @@
 // Files starting with "_" in /api are not deployed as routes on Vercel.
 import { createClient } from '@supabase/supabase-js';
 
+// Node 20 and older have no built-in WebSocket, which supabase-js expects. Fill it in from "ws".
+if (!globalThis.WebSocket) globalThis.WebSocket = (await import('ws')).default;
+
 export function send(res, status, data) {
   res.statusCode = status;
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
