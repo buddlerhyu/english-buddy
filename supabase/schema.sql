@@ -31,6 +31,11 @@ create index if not exists examples_sentence_idx on examples (sentence_id);
 create index if not exists expressions_sentence_idx on expressions (sentence_id);
 create index if not exists expressions_text_idx on expressions (lower(text));
 
+-- Give the server's secret key (service_role) access. Newer Supabase projects don't grant this automatically.
+grant usage on schema public to service_role;
+grant all on table sentences, examples, expressions to service_role;
+grant usage, select on all sequences in schema public to service_role;
+
 -- Lock the tables: with RLS on and no policies, only the server (service role key) can read/write.
 alter table sentences   enable row level security;
 alter table examples    enable row level security;
